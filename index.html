@@ -101,7 +101,7 @@ h2{font-family:var(--serif);font-weight:900;font-size:clamp(30px,4.2vw,54px);lin
 .card h3{font-family:var(--serif);font-weight:700;font-size:22px;line-height:1.45;margin:0 0 10px}
 .card p{font-size:14.5px;line-height:1.65;color:var(--body);margin:0}
 .card .k{font-family:"Inter Tight",var(--latin);font-style:italic;font-size:13px;color:var(--mute);display:block;margin-top:16px}
-.card.feature{grid-column:span 2}
+.card.feature{grid-column:1/-1}
 .card .shot{margin:0 0 18px;border:1px solid var(--line);border-radius:14px;overflow:hidden;background:#111}
 .card .shot img{width:100%;height:auto}
 .strip{display:grid;grid-template-columns:repeat(auto-fill,minmax(120px,1fr));gap:10px;margin-top:34px}
@@ -129,7 +129,6 @@ footer{border-top:1px solid var(--line);padding:22px var(--pad);font-size:12.5px
   display:flex;flex-wrap:wrap;gap:14px;justify-content:space-between}
 
 @media (max-width:760px){
-  .card.feature{grid-column:span 1}
   .bar{font-size:12px;gap:12px;padding:12px var(--pad)}
   .nav{display:none}
   .lede{font-size:14px;max-width:30ch}
